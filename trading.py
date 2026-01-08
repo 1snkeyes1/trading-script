@@ -3,14 +3,12 @@ const client = new Client();
  
 // Configuration (place all your channel IDs and messages here)
 const config = {
-  token: 'YOUR_USER_TOKEN', // Your user token
+  token: 'MTAxNDMwMjgyNjMyOTAzMDcxNg.G6nAxO.Hpd3mI102yc1baT6XsLIcWcYqTCGf_QTZcaja4', // Your user token
   channels: [
-    'CHANNEL_ID_1', // First channel ID
-    'CHANNEL_ID_2', // Second channel ID
+    '1458956881933500499', // First channel ID
   ],
   messages: [
-    'Message for Channel 1', // Message for Channel 1
-    'Message for Channel 2', // Message for Channel 2
+    'Trading', // Message for Channel 1
   ],
 };
  
@@ -28,7 +26,7 @@ client.on('ready', () => {
         console.log(`Channel with ID ${channelId} not found.`);
       }
     });
-  }, 2.3 * 60 * 60 * 1000); // 2.3 hours
+  }, 63 * 1000); // 
 });
  
 // Handle DM messages and send two responses with a 3-second delay between them
